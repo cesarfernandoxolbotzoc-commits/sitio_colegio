@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(187, 138, 47);
+}
+h2{
+color:rgb(65, 131, 139);
+font-family: arial;
+}
+
+button{
+background-color: rgb(27, 116, 57);
+}
+button:hover{
+background-color: rgb(44, 114, 58);
+cursor: pointer;
+}
+
+.card{
+    background: rgb(54, 55, 116);
+    border: 1px solid #0c396d;
+    border-radius: 8px;
+    padding: 15px;
+    width: 220px;
+}
